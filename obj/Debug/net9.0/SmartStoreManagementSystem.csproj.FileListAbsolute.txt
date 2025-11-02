@@ -1,0 +1,14 @@
+C:\SmartStoreManagementSystem\bin\Debug\net9.0\SmartStoreManagementSystem.exe
+C:\SmartStoreManagementSystem\bin\Debug\net9.0\SmartStoreManagementSystem.deps.json
+C:\SmartStoreManagementSystem\bin\Debug\net9.0\SmartStoreManagementSystem.runtimeconfig.json
+C:\SmartStoreManagementSystem\bin\Debug\net9.0\SmartStoreManagementSystem.dll
+C:\SmartStoreManagementSystem\bin\Debug\net9.0\SmartStoreManagementSystem.pdb
+C:\SmartStoreManagementSystem\obj\Debug\net9.0\SmartStoreManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\SmartStoreManagementSystem\obj\Debug\net9.0\SmartStoreManagementSystem.AssemblyInfoInputs.cache
+C:\SmartStoreManagementSystem\obj\Debug\net9.0\SmartStoreManagementSystem.AssemblyInfo.cs
+C:\SmartStoreManagementSystem\obj\Debug\net9.0\SmartStoreManagementSystem.csproj.CoreCompileInputs.cache
+C:\SmartStoreManagementSystem\obj\Debug\net9.0\SmartStoreManagementSystem.dll
+C:\SmartStoreManagementSystem\obj\Debug\net9.0\refint\SmartStoreManagementSystem.dll
+C:\SmartStoreManagementSystem\obj\Debug\net9.0\SmartStoreManagementSystem.pdb
+C:\SmartStoreManagementSystem\obj\Debug\net9.0\SmartStoreManagementSystem.genruntimeconfig.cache
+C:\SmartStoreManagementSystem\obj\Debug\net9.0\ref\SmartStoreManagementSystem.dll
